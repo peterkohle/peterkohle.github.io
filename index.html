@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>汤芳人本艺术_人本艺术影像创作_汤芳人本艺术官方网站</title>
+<meta name="description" content="汤芳人本艺术官方网站，专注人本艺术影像创作与内容生态，汇集原创精品视频、创作者社区与深度艺术解析，呈现真实、温暖、有力量的人本艺术表达。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171512'/%3E%3Ccircle cx='32' cy='26' r='11' fill='none' stroke='%23e0a45c' stroke-width='3'/%3E%3Cpath d='M18 52c3-10 11-15 14-15s11 5 14 15' fill='none' stroke='%23e0a45c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f4efe6;
+  --ink:#1d1a16;
+  --ink-soft:#4c463d;
+  --line:#d9d0c1;
+  --amber:#c47a2c;
+  --amber-deep:#96551a;
+  --cream:#fbf8f2;
+  --card:#fffdf9;
+  --shadow:0 10px 30px rgba(60,45,25,.09);
+  --radius:16px;
+  --maxw:1180px;
+  --stick:104px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  font-family:"Noto Serif SC","Songti SC","STSong","PingFang SC","Microsoft YaHei",serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.sans{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",sans-serif}
+
+/* ===== sticky top ===== */
+.sticky-top{position:sticky;top:0;z-index:100}
+.notice{
+  background:linear-gradient(90deg,#241d14,#3a2c1b 55%,#241d14);
+  color:#f0e2ca;font-size:13px;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;min-height:38px;padding-top:6px;padding-bottom:6px;overflow:hidden}
+.notice .tag{
+  flex:0 0 auto;background:var(--amber);color:#1d1a16;font-weight:700;
+  padding:1px 9px;border-radius:4px;font-size:12px;letter-spacing:.5px;
+}
+.notice-track{display:flex;gap:34px;white-space:nowrap;overflow:hidden;flex:1}
+.notice-track span{opacity:.92}
+.notice-track b{color:#f4c585;font-weight:600}
+
+header.site{
+  background:rgba(251,248,242,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 14px rgba(70,50,20,.05);
+}
+.head-inner{display:flex;align-items:center;gap:18px;min-height:66px}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{width:42px;height:42px}
+.brand-txt{line-height:1.2}
+.brand-txt strong{font-size:19px;letter-spacing:1.5px;display:block}
+.brand-txt em{font-style:normal;font-size:11px;letter-spacing:2.6px;color:var(--amber-deep);font-family:"PingFang SC",sans-serif}
+nav.main{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav.main a{
+  padding:8px 13px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;transition:.2s;position:relative;
+}
+nav.main a:hover{background:#efe5d4;color:var(--amber-deep)}
+.search{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:0 0 220px}
+.search input{border:none;outline:none;padding:8px 6px 8px 16px;font-size:13.5px;width:100%;background:transparent;font-family:"PingFang SC",sans-serif;color:var(--ink)}
+.search button{padding:8px 14px;background:var(--amber);color:#fff;font-size:13px;font-family:"PingFang SC",sans-serif;flex:0 0 auto;transition:.2s}
+.search button:hover{background:var(--amber-deep)}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:10px;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+#searchTip{max-width:var(--maxw);margin:0 auto;padding:0 22px;font-size:13px;color:var(--amber-deep);font-family:"PingFang SC",sans-serif}
+#searchTip:not(:empty){padding-bottom:9px}
+
+/* ===== hero ===== */
+.hero{padding:52px 0 46px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(760px 380px at 82% 8%,rgba(224,164,92,.18),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:48px;align-items:center;position:relative}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-family:"PingFang SC",sans-serif;
+  font-size:12.5px;letter-spacing:2px;color:var(--amber-deep);border:1px solid #e2cba6;
+  background:#fcf4e6;padding:5px 14px;border-radius:999px;margin-bottom:20px;
+}
+.kicker i{width:6px;height:6px;border-radius:50%;background:var(--amber);display:block}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.14;letter-spacing:3px;font-weight:800}
+h1 .thin{display:block;font-size:.42em;letter-spacing:6px;font-weight:400;color:var(--amber-deep);margin-top:14px}
+.hero-lead{margin-top:22px;font-size:16.5px;color:var(--ink-soft);max-width:34em}
+.hero-lead b{color:var(--amber-deep);font-weight:700}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;font-family:"PingFang SC",sans-serif}
+.chip{font-size:12.5px;padding:5px 12px;border-radius:999px;background:#ece2d0;color:#5c5140;letter-spacing:.4px}
+.chip.solid{background:var(--ink);color:#f2e6d2}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;
+  font-family:"PingFang SC",sans-serif;font-size:14.5px;letter-spacing:1px;transition:.22s;
+}
+.btn-primary{background:var(--ink);color:#f7eeda;box-shadow:0 8px 20px rgba(29,26,22,.22)}
+.btn-primary:hover{transform:translateY(-2px);background:#000;box-shadow:0 14px 26px rgba(29,26,22,.28)}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#f7eeda}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -18px rgba(70,45,15,.4);border:1px solid #e6d9c4;background:#fff}
+.hero-visual .frame svg{width:100%;height:auto}
+.hero-badge{
+  position:absolute;left:-18px;bottom:26px;background:var(--cream);border:1px solid #e3d5bc;
+  border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);font-family:"PingFang SC",sans-serif;
+}
+.hero-badge strong{display:block;font-size:22px;color:var(--amber-deep);line-height:1.2;font-family:"Noto Serif SC",serif}
+.hero-badge span{font-size:11.5px;letter-spacing:1.5px;color:#7a6b53}
+
+/* ===== stats ===== */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbf7ef,#f4eee3)}
+.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.stat{padding:30px 26px;position:relative}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat strong{font-size:clamp(30px,3.4vw,42px);color:var(--ink);letter-spacing:1px;line-height:1;font-weight:800}
+.stat strong em{font-style:normal;font-size:.5em;color:var(--amber-deep);margin-left:3px;letter-spacing:0}
+.stat p{margin-top:9px;font-size:13.5px;color:#6c5f4b;font-family:"PingFang SC",sans-serif;letter-spacing:.5px}
+
+/* ===== section base ===== */
+section.block{padding:64px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head .left{max-width:640px}
+.sec-no{font-family:"PingFang SC",sans-serif;font-size:12px;letter-spacing:3px;color:var(--amber);font-weight:700;display:block;margin-bottom:8px}
+h2{font-size:clamp(26px,3.2vw,36px);letter-spacing:2px;line-height:1.3;font-weight:800}
+h2 .hl{color:var(--amber-deep);position:relative}
+.sec-desc{margin-top:12px;color:var(--ink-soft);font-size:15px;max-width:42em}
+.sec-link{font-family:"PingFang SC",sans-serif;font-size:13.5px;color:var(--amber-deep);border-bottom:1px solid #d9b98c;padding-bottom:2px;white-space:nowrap}
+.sec-link:hover{color:var(--ink);border-color:var(--ink)}
+h3{font-size:19px;letter-spacing:1px;line-height:1.45;font-weight:700}
+
+/* ===== feature + list ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;align-items:start}
+.feat-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.28s}
+.feat-card:hover{transform:translateY(-4px);box-shadow:0 24px 46px -16px rgba(70,45,15,.28)}
+.feat-cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8ddc9}
+.feat-cover svg{width:100%;height:100%}
+.play{
+  position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;
+  background:rgba(29,26,22,.62);border:1.5px solid rgba(255,248,235,.85);color:#fff9ee;
+  display:flex;align-items:center;justify-content:center;font-size:19px;transition:.25s;
+}
+.feat-card:hover .play{background:var(--amber);border-color:var(--amber);transform:scale(1.06)}
+.pill{
+  position:absolute;top:14px;left:14px;background:rgba(29,26,22,.82);color:#fbeed8;
+  font-size:11.5px;padding:4px 11px;border-radius:999px;letter-spacing:1.5px;font-family:"PingFang SC",sans-serif;
+}
+.feat-body{padding:22px 24px 24px}
+.feat-body h3{font-size:23px;letter-spacing:1px}
+.feat-body p{margin-top:11px;color:var(--ink-soft);font-size:14.5px}
+.meta-line{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px;font-size:12.5px;color:#7d6f59;font-family:"PingFang SC",sans-serif}
+.meta-line span{display:inline-flex;align-items:center;gap:5px}
+.op-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.op{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-family:"PingFang SC",sans-serif;
+  padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:#fdfaf3;color:#5c5140;transition:.2s;
+}
+.op:hover{border-color:var(--amber);color:var(--amber-deep);background:#fdf3e2}
+.op.on{background:var(--amber);border-color:var(--amber);color:#fff}
+.op.heart.on{background:#c94a3a;border-color:#c94a3a}
+.vlist{display:flex;flex-direction:column;gap:16px}
+.vitem{
+  display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:13px;padding:18px 20px;transition:.22s;
+}
+.vitem:hover{border-color:#d8bb8f;background:#fffdf7;transform:translateX(3px)}
+.vitem .idx{font-family:"PingFang SC",sans-serif;font-size:20px;font-weight:800;color:#d9c39f;line-height:1.2}
+.vitem h4{font-size:16px;letter-spacing:.6px;line-height:1.5}
+.vitem p{font-size:13px;color:#7d6f59;margin-top:5px}
+.vitem .tag{font-family:"PingFang SC",sans-serif;font-size:11.5px;color:var(--amber-deep);background:#fdf1dd;border-radius:5px;padding:2px 8px;display:inline-block;margin-top:8px}
+.vitem .num{font-family:"PingFang SC",sans-serif;font-size:12px;color:#8d7c63;text-align:right;white-space:nowrap}
+.vitem .num b{display:block;font-size:14px;color:var(--ink);font-weight:700}
+
+/* ===== topics ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+  display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;transition:.26s;
+}
+.topic::after{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--amber),#e9c48d)}
+.topic:hover{transform:translateY(-4px);box-shadow:0 20px 40px -18px rgba(70,45,15,.3)}
+.topic .state{font-family:"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:1.5px;color:#8a795f;display:flex;justify-content:space-between}
+.topic .state b{color:var(--amber-deep);font-weight:700}
+.topic h3{font-size:18.5px}
+.topic p{font-size:13.5px;color:#7a6c55}
+.topic ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.topic li{font-size:13px;color:#5f5340;padding-left:16px;position:relative;font-family:"PingFang SC",sans-serif}
+.topic li::before{content:"›";position:absolute;left:2px;color:var(--amber);font-weight:700}
+.topic .mini-cover{aspect-ratio:16/9;border-radius:9px;overflow:hidden;border:1px solid var(--line)}
+.topic .mini-cover svg{width:100%;height:100%}
+
+/* ===== authors dual column ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.24s;
+}
+.author:hover{border-color:#d8bb8f;box-shadow:var(--shadow)}
+.avatar{
+  width:64px;height:64px;border-radius:50%;overflow:hidden;flex:0 0 auto;
+  border:2px solid #f0e2cb;box-shadow:0 4px 12px rgba(70,45,15,.14);
+}
+.avatar svg{width:100%;height:100%}
+.author .name{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.author .name h3{font-size:17px}
+.author .field{font-family:"PingFang SC",sans-serif;font-size:11.5px;color:var(--amber-deep);background:#fbf0dc;border-radius:5px;padding:2px 8px}
+.author .nums{font-family:"PingFang SC",sans-serif;font-size:12px;color:#8a795f;margin-top:5px}
+.author .nums b{color:var(--ink);font-weight:700}
+.author p{font-size:13px;color:#6f6250;margin-top:9px}
+.author .more{margin-top:11px;font-family:"PingFang SC",sans-serif;font-size:12.5px;color:var(--amber-deep);display:inline-flex;gap:5px;align-items:center}
+.author .more:hover{color:var(--ink)}
+
+/* ===== quotes ===== */
+.quote-wrap{background:linear-gradient(180deg,#251e15,#332818);color:#f2e5cd;padding:64px 0;position:relative}
+.quote-wrap::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 240px at 15% 0%,rgba(224,164,92,.22),transparent 70%);pointer-events:none}
+.quote-wrap h2{color:#f8eed9}
+.quote-wrap .sec-desc{color:#c8b79c}
+.quote-wrap .sec-no{color:#e0a45c}
+.quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;position:relative}
+.qcard{
+  background:rgba(255,250,238,.055);border:1px solid rgba(240,225,198,.18);
+  border-radius:15px;padding:24px 26px;position:relative;transition:.24s;
+}
+.qcard:hover{background:rgba(255,250,238,.09);transform:translateY(-3px)}
+.qcard .mark{font-size:40px;line-height:1;color:#d5a25c;opacity:.75;font-family:Georgia,serif}
+.qcard p{font-size:15px;line-height:1.85;color:#efe2c9;margin-top:6px}
+.qcard .who{display:flex;align-items:center;gap:10px;margin-top:16px;font-family:"PingFang SC",sans-serif;font-size:12.5px;color:#bfa987}
+.qcard .who .dot{width:26px;height:26px;border-radius:50%;background:#5c4525;color:#f4dfb8;display:flex;align-items:center;justify-content:center;font-size:12px;flex:0 0 auto}
+.stars{color:#e6b26a;letter-spacing:2px;font-size:12.5px;margin-top:4px}
+
+/* ===== analysis 解析 ===== */
+.analysis{background:var(--cream)}
+.an-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:44px;align-items:start}
+.an-main{font-size:15.5px;color:#3d372f}
+.an-main h3{margin-top:34px;margin-bottom:12px;padding-left:14px;position:relative;font-size:20px}
+.an-main h3:first-child{margin-top:0}
+.an-main h3::before{content:"";position:absolute;left:0;top:.35em;width:5px;height:1.05em;border-radius:3px;background:linear-gradient(180deg,var(--amber),#e9c48d)}
+.an-main p{margin-top:12px;text-indent:2em}
+.an-main p.no-indent{text-indent:0}
+.an-main .hl{color:var(--amber-deep);font-weight:700;background:linear-gradient(transparent 62%,#f7e2bd 62%);padding:0 1px}
+.an-side{position:sticky;top:calc(var(--stick) + 18px);display:flex;flex-direction:column;gap:18px}
+.side-card{background:#fffdf8;border:1px solid var(--line);border-radius:15px;padding:22px}
+.side-card h4{font-size:15.5px;letter-spacing:.8px;padding-bottom:11px;border-bottom:1px solid var(--line);margin-bottom:13px}
+.side-card ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.side-card li{font-size:13px;color:#5f5340;font-family:"PingFang SC",sans-serif;display:flex;justify-content:space-between;gap:10px}
+.side-card li b{color:var(--amber-deep);font-weight:700;white-space:nowrap}
+.side-card .note{font-size:12.5px;color:#8a795f;line-height:1.8;margin-top:6px;font-family:"PingFang SC",sans-serif}
+.mini-bars{display:flex;flex-direction:column;gap:14px;margin-top:4px}
+.mini-bar span{display:flex;justify-content:space-between;font-family:"PingFang SC",sans-serif;font-size:12.5px;color:#6f6250;margin-bottom:5px}
+.mini-bar i{display:block;height:7px;border-radius:99px;background:#eee3d0;overflow:hidden}
+.mini-bar i b{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--amber-deep),#e5b478)}
+
+/* ===== timeline ===== */
+.tl{position:relative;padding-left:30px;margin-top:8px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,#e2c79c,#e8ddc9)}
+.tl-item{position:relative;padding:0 0 30px 8px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-29px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--cream);border:3px solid var(--amber)}
+.tl-item time{font-family:"PingFang SC",sans-serif;font-size:12px;letter-spacing:1.5px;color:var(--amber-deep);font-weight:700}
+.tl-item h3{font-size:17.5px;margin-top:6px}
+.tl-item p{font-size:13.5px;color:#6f6250;margin-top:7px}
+
+/* ===== news + partners ===== */
+.dual{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:start}
+.news-list{display:flex;flex-direction:column;gap:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-item{display:grid;grid-template-columns:88px minmax(0,1fr);gap:18px;padding:20px 22px;border-bottom:1px solid #efe6d6;transition:.2s}
+.news-item:last-child{border-bottom:none}
+.news-item:hover{background:#fffaf0}
+.news-item time{font-family:"PingFang SC",sans-serif;font-size:12.5px;color:var(--amber-deep);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:15.5px}
+.news-item p{font-size:12.8px;color:#7d6f59;margin-top:5px}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.partner{
+  border:1px dashed #d9c9ac;border-radius:12px;padding:18px 16px;background:#fffdf8;
+  display:flex;align-items:center;gap:12px;font-family:"PingFang SC",sans-serif;transition:.2s;
+}
+.partner:hover{border-style:solid;border-color:#d0a86f;background:#fffaf0}
+.partner .plogo{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:#fff;flex:0 0 auto;letter-spacing:0}
+.partner b{display:block;font-size:14px;color:var(--ink)}
+.partner span{font-size:11.5px;color:#8a795f}
+
+/* ===== FAQ ===== */
+.faq-wrap{background:linear-gradient(180deg,#f7f1e6,#f1e9db)}
+.faq-list{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+details.q{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:0 22px;transition:.2s}
+details.q[open]{border-color:#d8bb8f;box-shadow:var(--shadow)}
+details.q summary{
+  list-style:none;cursor:pointer;padding:18px 30px 18px 0;position:relative;
+  font-size:15.5px;font-weight:700;letter-spacing:.6px;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{
+  content:"";position:absolute;right:2px;top:50%;width:9px;height:9px;
+  border-right:2px solid var(--amber-deep);border-bottom:2px solid var(--amber-deep);
+  transform:translateY(-70%) rotate(45deg);transition:.25s;
+}
+details.q[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details.q .ans{padding:0 0 20px;font-size:14px;color:#6f6250;border-top:1px dashed var(--line);padding-top:14px;margin-top:-2px}
+
+/* ===== footer ===== */
+footer.site{background:#1c1710;color:#c9bba2;padding:58px 0 26px;font-family:"PingFang SC",sans-serif}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,.72fr));gap:34px;padding-bottom:38px;border-bottom:1px solid rgba(240,225,198,.13)}
+.foot-brand .bline{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+.foot-brand .bline svg{width:40px;height:40px}
+.foot-brand strong{color:#f4e8d2;font-size:19px;letter-spacing:2px;font-family:"Noto Serif SC",serif}
+.foot-brand p{font-size:12.8px;line-height:1.9;color:#9d907a;max-width:30em}
+footer h5{color:#f0e2c8;font-size:13.5px;letter-spacing:1.5px;margin-bottom:14px;font-weight:700}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+footer ul a{font-size:12.8px;color:#9d907a;transition:.2s}
+footer ul a:hover{color:#e6b26a}
+.foot-bottom{display:flex;justify-content:space-between;gap:18px;padding-top:24px;flex-wrap:wrap;font-size:12.2px;color:#857862}
+.foot-bottom .tags{display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== toast & modal ===== */
+#toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,26px);
+  background:#241d14;color:#f6ead2;padding:12px 24px;border-radius:999px;font-size:13.5px;
+  font-family:"PingFang SC",sans-serif;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+  box-shadow:0 14px 32px rgba(0,0,0,.3);letter-spacing:.5px;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,19,12,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;z-index:400;padding:22px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--cream);border-radius:18px;max-width:520px;width:100%;max-height:86vh;overflow:auto;
+  padding:30px 30px 26px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.4);animation:pop .28s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.modal h3{font-size:21px;letter-spacing:1px;padding-right:30px}
+.modal .close{position:absolute;right:18px;top:16px;width:32px;height:32px;border-radius:50%;background:#ece2d0;color:#5c5140;font-size:17px;display:flex;align-items:center;justify-content:center;transition:.2s}
+.modal .close:hover{background:var(--ink);color:#fff}
+.modal p{font-size:14px;color:#5f5340;margin-top:14px;line-height:1.85}
+.modal .field-row{margin-top:16px}
+.modal label{font-family:"PingFang SC",sans-serif;font-size:12.5px;color:#7a6c55;display:block;margin-bottom:6px;letter-spacing:.5px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 13px;font-size:14px;
+  font-family:"PingFang SC",sans-serif;background:#fffdf8;outline:none;color:var(--ink);resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(196,122,44,.14)}
+.modal .submit{margin-top:18px;width:100%;justify-content:center}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.share-row button{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fffdf8;font-size:13px;font-family:"PingFang SC",sans-serif;transition:.2s}
+.share-row button:hover{border-color:var(--amber);color:var(--amber-deep);background:#fdf3e2}
+
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#f4e6cc;display:flex;align-items:center;justify-content:center;
+  font-size:17px;box-shadow:0 10px 26px rgba(30,22,10,.35);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--amber-deep);transform:translateY(-3px)}
+
+/* ===== responsive ===== */
+@media(max-width:1000px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .hero-visual{max-width:620px}
+  .hero-badge{left:auto;right:14px;bottom:-16px}
+  .focus-grid{grid-template-columns:minmax(0,1fr)}
+  .an-grid{grid-template-columns:minmax(0,1fr)}
+  .an-side{position:static;flex-direction:row;flex-wrap:wrap}
+  .an-side .side-card{flex:1 1 260px}
+  .dual{grid-template-columns:minmax(0,1fr)}
+  .foot-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:860px){
+  :root{--stick:96px}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fbf8f2;border-bottom:1px solid var(--line);flex-direction:column;
+    padding:10px 18px 18px;gap:2px;box-shadow:0 18px 32px rgba(70,45,15,.14);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:11px 12px;border-radius:8px}
+  header.site{position:relative}
+  .head-inner{flex-wrap:wrap;padding-top:9px;padding-bottom:9px;min-height:58px}
+  .burger{display:flex;margin-left:auto}
+  .search{order:5;flex:1 1 100%;margin-bottom:2px}
+  .topic-grid{grid-template-columns:minmax(0,1fr)}
+  .author-grid{grid-template-columns:minmax(0,1fr)}
+  .quote-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+  :root{--stick:92px}
+  .hero{padding:36px 0 40px}
+  h1{letter-spacing:1.5px}
+  .stats-grid{grid-template-columns:minmax(0,1fr)}
+  .stat+.stat{border-left:none;border-top:1px solid var(--line)}
+  .stat{padding:22px 6px}
+  section.block{padding:46px 0}
+  .vitem{grid-template-columns:minmax(0,1fr);gap:8px}
+  .vitem .idx{display:none}
+  .vitem .num{text-align:left}
+  .news-item{grid-template-columns:minmax(0,1fr);gap:6px}
+  .partner-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-top{grid-template-columns:minmax(0,1fr);gap:26px}
+  .modal{padding:26px 20px}
+  .an-main p{text-indent:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="notice-track">
+        <span><b>新增</b>「人本之手」创作企划第 4 期上线，12 位创作者记录手作专注时刻</span>
+        <span><b>更新</b>汤芳人本艺术官网创作者主页焕新，支持作品合集与年表检索</span>
+        <span><b>报名</b>2027 人本艺术影像挑战赛开启，投稿截止 2027/01/20</span>
+        <span><b>下载</b>《人本影像观察报告 · 冬卷》高清版开放下载</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="汤芳人本艺术官网首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1d1a16"/>
+          <circle cx="32" cy="25" r="10.5" fill="none" stroke="#e0a45c" stroke-width="2.6"/>
+          <path d="M17 53c3.4-10.4 11.4-15.4 15-15.4S43.6 42.6 47 53" fill="none" stroke="#e0a45c" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M24 25h16" stroke="#e0a45c" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+        </svg>
+        <div class="brand-txt">
+          <strong>汤芳人本艺术</strong>
+          <em>TANGFANG HUMANIST ART</em>
+        </div>
+      </a>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <a href="#focus">精选影像</a>
+        <a href="#topics">专题企划</a>
+        <a href="#scenes">艺术解析</a>
+        <a href="#creators">创作者</a>
+        <a href="#voices">观众口碑</a>
+        <a href="#updates">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="search">
+        <input id="q" type="search" placeholder="搜索作品 / 创作者 / 专题" aria-label="站内搜索">
+        <button id="qBtn" type="button">搜索</button>
+      </div>
+      <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+    </div>
+    <div id="searchTip" aria-live="polite"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker"><i></i>人本艺术视频品牌 · 官方网站</span>
+        <h1>汤芳人本艺术<span class="thin">记录人的温度与光</span></h1>
+        <p class="hero-lead">
+          作为深耕人本影像领域的<b>原创视频品牌</b>，汤芳人本艺术以真实人物的日常、手作、迁徙与对话为拍摄对象，
+          通过高质量影像与开放式社区，为创作者搭建值得信赖的内容生态，也为每一位观众提供可以反复观看的<b>精品内容</b>。
+        </p>
+        <p class="hero-lead" style="font-size:14.5px;margin-top:14px;color:#6f6250">
+          官网现已开放创作投稿、作品合集、年表检索与高清下载，企业与创作者可在同一平台完成从创意到发布的完整流程。
+        </p>
+        <div class="hero-meta">
+          <span class="chip solid">品牌官方</span>
+          <span class="chip">原创正版</span>
+          <span class="chip">高清影像</span>
+          <span class="chip">持续运营</span>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#focus">观看精选影像 →</a>
+          <a class="btn btn-ghost" href="#creators">进入创作者社区</a>
+          <button class="btn btn-ghost" type="button" data-open="submit">我要投稿</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <svg viewBox="0 0 800 560" role="img" aria-label="汤芳人本艺术首屏主视觉：暖光窗下的手与陶坯">
+            <defs>
+              <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f6e6c8"/><stop offset="1" stop-color="#d9b27b"/>
+              </linearGradient>
+              <linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#7a5a34"/><stop offset="1" stop-color="#3b2b18"/>
+              </linearGradient>
+              <linearGradient id="hg3" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fdf8ee"/><stop offset="1" stop-color="#ecd9b6"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="560" fill="url(#hg1)"/>
+            <path d="M0 392 Q190 330 400 372 T800 350 V560 H0Z" fill="#c69c66" opacity=".55"/>
+            <rect x="72" y="58" width="300" height="270" rx="8" fill="url(#hg3)"/>
+            <path d="M72 58h300v270H72z" fill="none" stroke="#b08a58" stroke-width="5"/>
+            <path d="M222 58v270M72 193h300" stroke="#c8a473" stroke-width="4"/>
+            <circle cx="560" cy="196" r="118" fill="#f3d9ab" opacity=".8"/>
+            <ellipse cx="560" cy="352" rx="150" ry="30" fill="#8a6337" opacity=".35"/>
+            <path d="M498 336c0-42 26-72 62-72s62 30 62 72z" fill="url(#hg2)"/>
+            <ellipse cx="560" cy="336" rx="62" ry="17" fill="#241a0e"/>
+            <path d="M520 250c-16 22-24 46-22 72M600 250c16 22 24 46 22 72" stroke="#5e3f20" stroke-width="12" stroke-linecap="round" fill="none"/>
+            <path d="M470 400c42 20 138 20 180 0" stroke="#5e3f20" stroke-width="9" stroke-linecap="round" fill="none" opacity=".6"/>
+            <circle cx="196" cy="440" r="6" fill="#8a6337" opacity=".7"/>
+            <circle cx="248" cy="470" r="4" fill="#8a6337" opacity=".55"/>
+            <circle cx="660" cy="430" r="5" fill="#8a6337" opacity=".6"/>
+            <path d="M92 470h132M598 484h120" stroke="#b08a58" stroke-width="3" opacity=".5"/>
+          </svg>
+        </div>
+        <div class="hero-badge">
+          <strong>1,860+</strong>
+          <span>原创人本艺术影像</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- stats -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat">
+        <strong data-count="1860">0</strong>
+        <p>累计出品原创影像作品 · 支</p>
+      </div>
+      <div class="stat">
+        <strong data-count="263">0<em>万</em></strong>
+        <p>社区创作者与观众共同观看 · 次/月</p>
+      </div>
+      <div class="stat">
+        <strong data-count="98"><span>0</span><em>%</em></strong>
+        <p>正版高清内容占比 · 品质承诺</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- S3 focus -->
+  <section class="block" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <span class="sec-no">01 / 精选影像</span>
+          <h2>本期焦点 · <span class="hl">汤芳人本艺术</span>镜头里的普通人</h2>
+          <p class="sec-desc">从陶坊到菜市场，从旧厂房到山间小学，我们把镜头交给真实生活。以下为主站当期重点推荐，全部为品牌原创、正版高清内容。</p>
+        </div>
+        <a class="sec-link" href="#topics">查看全部精选 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="feat-card">
+          <div class="feat-cover">
+            <svg viewBox="0 0 800 450" role="img" aria-label="焦点作品《手上的年轮》封面：陶艺人双手与旋转陶坯特写">
+              <defs>
+                <linearGradient id="fc1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#5b452a"/><stop offset="1" stop-color="#2a2014"/>
+                </linearGradient>
+                <radialGradient id="fc2" cx=".5" cy=".45" r=".55">
+                  <stop offset="0" stop-color="#f2d7a8"/><stop offset="1" stop-color="#c09053"/>
+                </radialGradient>
+              </defs>
+              <rect width="800" height="450" fill="url(#fc1)"/>
+              <ellipse cx="400" cy="300" rx="230" ry="70" fill="#1b140c" opacity=".6"/>
+              <ellipse cx="400" cy="286" rx="150" ry="44" fill="url(#fc2)"/>
+              <path d="M250 286c0-40 30-60 62-56l10 62z" fill="#dcb087"/>
+              <path d="M550 286c0-40-30-60-62-56l-10 62z" fill="#dcb087"/>
+              <path d="M290 250c22-16 60-22 110-22s88 6 110 22" stroke="#f0d2a5" stroke-width="10" stroke-linecap="round" fill="none" opacity=".8"/>
+              <circle cx="400" cy="128" r="46" fill="#f7e3bd" opacity=".22"/>
+              <path d="M96 392h608" stroke="#c39b62" stroke-width="2" opacity=".45"/>
+              <text x="400" y="424" text-anchor="middle" font-family="PingFang SC,sans-serif" font-size="17" fill="#e8d2ac" letter-spacing="5" opacity=".8">手 · 泥 · 光</text>
+            </svg>
+            <span class="pill">重点推荐</span>
+            <span class="play" aria-hidden="true">▶</span>
+          </div>
+          <div class="feat-body">
+            <h3>手上的年轮｜跟拍一位陶艺人 37 天</h3>
+            <p>汤芳人本艺术摄制组在景德镇驻留 37 天，用近乎静默的镜头记录一位 62 岁陶艺人的作息、失误与和解。没有旁白解说，只有泥土、水与呼吸的声音。</p>
+            <div class="meta-line">
+              <span>导演：汤芳</span><span>时长 24:18</span><span>2026-11-18 发布</span><span>4K 高清</span>
+            </div>
+            <div class="op-row" data-ops>
+              <button class="op" type="button" data-like><span class="lp">♥</span> 点赞 <b class="lcount">3,842</b></button>
+              <button class="op heart" type="button" data-fav><span>♡</span> 收藏</button>
+              <button class="op" type="button" data-open="comment">评论 216</button>
+              <button class="op" type="button" data-open="share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <span class="idx">01</span>
+            <div>
+              <h4>早市七点：一条街的 40 年早餐史</h4>
+              <p>跟随三位摊主从凌晨备料拍到收摊，记录城市里最稳定的日常秩序。</p>
+              <span class="tag">城市探索</span>
+            </div>
+            <div class="num"><b>1.2万</b>播放</div>
+          </article>
+          <article class="vitem">
+            <span class="idx">02</span>
+            <div>
+              <h4>我的手作台｜用旧木料做一张小凳</h4>
+              <p>完整流程拆解：选料、刨削、榫卯、上蜡，附可下载图纸。</p>
+              <span class="tag">手作DIY</span>
+            </div>
+            <div class="num"><b>8,760</b>播放</div>
+          </article>
+          <article class="vitem">
+            <span class="idx">03</span>
+            <div>
+              <h4>三分钟学会人本影像的自然光布光</h4>
+              <p>窗光、反光板与一块白布的三种组合，拍出有呼吸感的人物影像。</p>
+              <span class="tag">教程干货</span>
+            </div>
+            <div class="num"><b>7,415</b>播放</div>
+          </article>
+          <article class="vitem">
+            <span class="idx">04</span>
+            <div>
+              <h4>她把奶奶的口述史做成了一部短片</h4>
+              <p>创作者对谈：如何用手机完成一次家族影像的抢救性记录。</p>
+              <span class="tag">人物访谈</span>
+            </div>
+            <div class="num"><b>6,902</b>播放</div>
+          </article>
+          <article class="vitem">
+            <span class="idx">05</span>
+            <div>
+              <h4>深夜剪辑室：一条 8 分钟短片的第 14 版</h4>
+              <p>从素材到成片的取舍过程，含时间轴与配乐选择思路。</p>
+              <span class="tag">创作幕后</span>
+            </div>
+            <div class="num"><b>5,348</b>播放</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 topics -->
+  <section class="block" id="topics" style="background:linear-gradient(180deg,#fbf7ef,#f5efe4)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <span class="sec-no">02 / 专题企划</span>
+          <h2>专题企划 · <span class="hl">人本艺术</span>的四个长期切口</h2>
+          <p class="sec-desc">汤芳人本艺术官网以长期专题承载内容生态，每一个企划都有明确的创作方法、更新节奏与投稿通道，欢迎社区创作者共同参与。</p>
+        </div>
+        <a class="sec-link" href="#faq">企划投稿规则 →</a>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic">
+          <div class="mini-cover">
+            <svg viewBox="0 0 400 225" role="img" aria-label="专题「人本之手」封面：双手握住工具的简笔构图">
+              <rect width="400" height="225" fill="#efe0c4"/>
+              <circle cx="300" cy="70" r="52" fill="#e0bd8a" opacity=".7"/>
+              <path d="M120 168c14-30 44-48 80-48s66 18 80 48" stroke="#8a6337" stroke-width="9" fill="none" stroke-linecap="round"/>
+              <path d="M150 120l30-46M250 120l-30-46" stroke="#8a6337" stroke-width="7" stroke-linecap="round"/>
+              <rect x="176" y="60" width="48" height="14" rx="7" fill="#5c3f22"/>
+            </svg>
+          </div>
+          <div class="state"><span>长期企划</span><b>更新至第 4 期</b></div>
+          <h3>人本之手</h3>
+          <p>记录手艺人、修理工、厨师与乐器制作者的手部动作，以特写构成一套关于专注的影像档案。</p>
+          <ul>
+            <li>04 期 · 修表匠的放大镜</li>
+            <li>03 期 · 面包房的凌晨三点</li>
+            <li>02 期 · 一根琴弦的 9 道工序</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <div class="mini-cover">
+            <svg viewBox="0 0 400 225" role="img" aria-label="专题「回到街角」封面：街巷与行人剪影">
+              <rect width="400" height="225" fill="#dfe4dc"/>
+              <rect x="0" y="150" width="400" height="75" fill="#b9c2b2"/>
+              <rect x="38" y="56" width="90" height="110" fill="#a8b3a2"/>
+              <rect x="146" y="82" width="66" height="84" fill="#94a08e"/>
+              <rect x="230" y="40" width="118" height="126" fill="#a8b3a2"/>
+              <circle cx="330" cy="118" r="15" fill="#5d6b56"/>
+              <path d="M330 133v30M318 148h24" stroke="#5d6b56" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="80" cy="130" r="12" fill="#6f7d66"/>
+              <path d="M80 142v26M70 154h20" stroke="#6f7d66" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="state"><span>城市系列</span><b>更新至第 6 期</b></div>
+          <h3>回到街角</h3>
+          <p>以固定机位与长镜头记录一条街的四季，观察人本艺术如何在最普通的空间里自然发生。</p>
+          <ul>
+            <li>06 期 · 修鞋摊的最后一夏</li>
+            <li>05 期 · 公交站台的三分钟</li>
+            <li>04 期 · 雨天的报刊亭</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <div class="mini-cover">
+            <svg viewBox="0 0 400 225" role="img" aria-label="专题「口述与家」封面：录音设备与旧照片">
+              <rect width="400" height="225" fill="#f2e6d8"/>
+              <rect x="70" y="60" width="120" height="90" rx="6" fill="#fffaf1" stroke="#c9a97c" stroke-width="3"/>
+              <circle cx="130" cy="105" r="24" fill="#e0bd8a"/>
+              <path d="M130 89v32M114 105h32" stroke="#8a6337" stroke-width="4" stroke-linecap="round"/>
+              <rect x="232" y="86" width="98" height="64" rx="10" fill="#5c452b"/>
+              <circle cx="258" cy="118" r="13" fill="#e6c79a"/>
+              <circle cx="304" cy="118" r="13" fill="#e6c79a"/>
+              <path d="M80 178h240" stroke="#c9a97c" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+            </svg>
+          </div>
+          <div class="state"><span>家族记忆</span><b>开放投稿中</b></div>
+          <h3>口述与家</h3>
+          <p>鼓励创作者用声音与影像保存家族记忆，官网提供采访提纲、录音规范与后期模板下载。</p>
+          <ul>
+            <li>用 5 个问题打开长辈的话匣子</li>
+            <li>家庭影像的修复与整理方法</li>
+            <li>一部长片的素材归档清单</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S: analysis 关键词解析 -->
+  <section class="block analysis" id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <span class="sec-no">03 / 艺术解析</span>
+          <h2>深度解析：什么是<span class="hl">人本艺术</span></h2>
+          <p class="sec-desc">作为持续运营的人本艺术视频品牌，我们把创作方法公开写下来，让社区里的每一次拍摄都有可参照的坐标。</p>
+        </div>
+      </div>
+
+      <div class="an-grid">
+        <div class="an-main">
+          <h3>把人放在画面的中心，而不是背景里</h3>
+          <p>汤芳人本艺术所理解的人本艺术，并不是一种题材标签，而是一种观看顺序：先看见人，再看见环境。我们在拍摄一支短视频时，会先把镜头高度降到被拍摄者的视线位置，让他不必仰头或俯身地说话。这个动作看似微小，却决定了影像里的人是主体还是陪衬。在人本艺术的实践里，人物不需要被拔高成英雄，也不必被压低成素材，他只需要以本来的体量出现在画面中央，带着自己的语速、停顿和口音。我们坚持在<span class="hl">原创</span>作品中使用同期声，是因为声音里藏着一个人最真实的处境：紧张时加快的呼吸、说到亲人时突然的低音、被问住时的沉默。这些东西一旦被配乐盖过去，人本艺术也就失去了重量。</p>
+
+          <h3>为什么人本艺术值得被长期记录</h3>
+          <p>人本艺术的核心价值在于可积累性。一次拍摄只能留下一个瞬间，但当成百上千个瞬间被同一种方法记录下来，它们之间就会产生对话。汤芳人本艺术在官网建立了年表体系，同一位创作者在不同年份的影像可以被并置观看：2023 年他在旧厂房里做饭，2025 年他搬进了新居，2026 年他在阳台上种下第一盆薄荷。观众看到的不是猎奇，而是变化本身。这种长期主义也构成了我们对<span class="hl">品质</span>的理解——品质不是单支片子的清晰度，而是内容生态里能被反复检索、反复观看的稳定水准。正因如此，我们坚持正版授权、高清归档与完整的作品信息，让每一支影像在五年后仍然可以被准确地找到。</p>
+
+          <h3>创作者的边界与观众的参与</h3>
+          <p>人本艺术不是创作者独白的艺术。汤芳人本艺术官网为每支作品保留评论区、收藏夹与创作笔记，观众可以指出画面里被忽略的细节，也可以上传自己的同题作品。我们相信社区的力量来自具体的对话，而不是宏大的口号。在「回到街角」专题里，一位观众留言说，他认出了镜头里那个修鞋摊，因为他的父亲也在那里修过鞋；两天后他上传了自己拍的三分钟短片，画面是他的父亲把工具箱收好、拉下卷帘门。这样的接续让人本艺术从单向传播变成双向的陪伴。我们把这些参与视为内容生态的一部分，并在每季度的「人本影像观察报告」里，公开收录观众提出的方法与修正，让创作方法始终处于可讨论、可更新的状态。</p>
+
+          <h3>从一支短片到一套可复用的方法</h3>
+          <p>很多人第一次接触人本艺术，是从手机拍摄开始的。汤芳人本艺术并不认为设备决定一切，我们更看重拍摄者在场的方式：提前十分钟到，先不打开机器，只是坐下来看；拍摄前先说明用途，征得明确同意；结束后把成片给被拍摄者看一遍，允许他修改不适合公开的部分。这些看起来与画面无关的动作，恰恰决定了影像是否被信任。方法论上，我们把它拆成四步：观察、建立关系、记录、回看。观察是为了找到真正属于这个人的动作习惯；建立关系是为了让镜头不再被当作威胁；记录时尽量少干预，多等待；回看则是一次伦理检查。我们把这套方法写成可下载的创作手册，也做成了在线检查清单，供社区创作者在投稿前逐项对照。人本艺术的<span class="hl">专业</span>并不来自设备的昂贵，而来自这些反复被验证的细节。</p>
+          <p>回到最初的问题：什么是人本艺术？我们的回答是——它是一种把人的尊严放在画面之前的选择，一种愿意花时间等待真实反应的工作方式，也是一种相信普通生活值得被认真记录的长期信念。汤芳人本艺术愿意做这件事的持续运营者，把每一次拍摄当作一次郑重的会面，把每一支成片当作一份可以交还给被拍摄者的礼物。</p>
+        </div>
+
+        <aside class="an-side">
+          <div class="side-card">
+            <h4>品牌关键词对照</h4>
+            <ul>
+              <li><span>人本艺术影像</span><b>1,860 支</b></li>
+              <li><span>签约与入驻创作者</span><b>312 位</b></li>
+              <li><span>长期专题企划</span><b>4 个</b></li>
+              <li><span>正版高清内容占比</span><b>98%</b></li>
+              <li><span>社区月均互动</span><b>26 万次</b></li>
+            </ul>
+            <p class="note">数据统计截至 2026 年 11 月，由汤芳人本艺术官网内容中心发布。</p>
+          </div>
+          <div class="side-card">
+            <h4>创作方法四步</h4>
+            <div class="mini-bars">
+              <div class="mini-bar"><span><b>观察</b><b>25%</b></span><i><b style="width:25%"></b></i></div>
+              <div class="mini-bar"><span><b>建立关系</b><b>25%</b></span><i><b style="width:25%"></b></i></div>
+              <div class="mini-bar"><span><b>记录</b><b>30%</b></span><i><b style="width:30%"></b></i></div>
+              <div class="mini-bar"><span><b>回看</b><b>20%</b></span><i><b style="width:20%"></b></i></div>
+            </div>
+            <p class="note">四步同等重要，回看环节决定作品能否公开。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5authors -->
+  <section class="block" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <span class="sec-no">04 / 创作者矩阵</span>
+          <h2>人本艺术<span class="hl">创作者</span>与他们的长期项目</h2>
+          <p class="sec-desc">他们是汤芳人本艺术社区的核心成员，长期在同一片生活里拍摄。以下简介由创作者本人提供并经官网核实。</p>
+        </div>
+        <button class="sec-link" type="button" data-open="submit">申请入驻 →</button>
+      </div>
+
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者汤芳的头像：暖橙色圆形首字插画">
+              <circle cx="32" cy="32" r="32" fill="#c47a2c"/>
+              <circle cx="32" cy="25" r="10" fill="#f7e3c2"/>
+              <path d="M14 58c3-12 10-17 18-17s15 5 18 17" fill="#f7e3c2"/>
+            </svg>
+          </div>
+          <div>
+            <div class="name"><h3>汤芳</h3><span class="field">品牌主理人 · 导演</span></div>
+            <div class="nums">作品 <b>186</b> 支 · 粉丝 <b>42.6万</b></div>
+            <p>从业十七年，早年做过纪录片场记与剪辑，2019 年创立汤芳人本艺术。习惯用固定机位长时间等待，认为最好的镜头往往出现在拍摄者准备收工之后。近年专注「人本之手」系列，主张把人拍得比风景更清楚。</p>
+            <button class="more" type="button" data-open="author" data-name="汤芳">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者陈砚的头像：墨绿色圆形首字插画">
+              <circle cx="32" cy="32" r="32" fill="#4d6a4a"/>
+              <rect x="20" y="18" width="24" height="24" rx="6" fill="#e6efdf"/>
+              <path d="M16 56c4-11 9-15 16-15s12 4 16 15" fill="#e6efdf"/>
+            </svg>
+          </div>
+          <div>
+            <div class="name"><h3>陈砚</h3><span class="field">城市影像 · 摄影指导</span></div>
+            <div class="nums">作品 <b>94</b> 支 · 粉丝 <b>18.3万</b></div>
+            <p>长期拍摄老城区与早市，坚持在同一个机位记录四季变化。擅长自然光与非介入式拍摄，认为城市影像的价值在于“不打扰”。目前主持「回到街角」专题第六期，正在整理十年来的街景素材，计划做一次线下放映。</p>
+            <button class="more" type="button" data-open="author" data-name="陈砚">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者林知夏的头像：砖红色圆形首字插画">
+              <circle cx="32" cy="32" r="32" fill="#b4553f"/>
+              <circle cx="32" cy="24" r="11" fill="#fbe7d6"/>
+              <path d="M12 58c3-13 11-18 20-18s17 5 20 18" fill="#fbe7d6"/>
+            </svg>
+          </div>
+          <div>
+            <div class="name"><h3>林知夏</h3><span class="field">家庭记忆 · 口述记录</span></div>
+            <div class="nums">作品 <b>61</b> 支 · 粉丝 <b>12.9万</b></div>
+            <p>原本是中学语文老师，为了记录奶奶的口述史开始学拍摄，后来成为全职创作者。擅长用极简设备完成长访谈，作品里常有方言与停顿。她整理的「五个问题采访提纲」在官网下载量已超过两万次，是社区最受欢迎的实用工具之一。</p>
+            <button class="more" type="button" data-open="author" data-name="林知夏">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" role="img" aria-label="创作者周木的头像：深褐色圆形首字插画">
+              <circle cx="32" cy="32" r="32" fill="#5c452b"/>
+              <rect x="17" y="20" width="30" height="22" rx="5" fill="#f0dcc0"/>
+              <circle cx="32" cy="31" r="6" fill="#5c452b"/>
+              <path d="M14 56c3-12 10-17 18-17s15 5 18 17" fill="#f0dcc0"/>
+            </svg>
+          </div>
+          <div>
+            <div class="name"><h3>周木</h3><span class="field">手作工艺 · 教程作者</span></div>
+            <div class="nums">作品 <b>132</b> 支 · 粉丝 <b>24.1万</b></div>
+            <p>木工出身，做影像的初衷是把手艺步骤讲清楚。他的视频节奏很慢，几乎每期都有可下载图纸与材料清单，被观众称为“能边看边做”的教程。周木坚持所有教程使用可回收木料，并在作品页标注材料来源，这种诚实让他在社区里获得了极高的口碑。</p>
+            <button class="more" type="button" data-open="author" data-name="周木">查看作者档案 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 quotes 评论区 -->
+  <section class="quote-wrap" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <span class="sec-no">05 / 观众口碑</span>
+          <h2 style="color:#f8eed9">他们在这<b style="color:#e0a45c">人本艺术</b>社区里留下的句子</h2>
+          <p class="sec-desc">评论来自汤芳人本艺术官网真实用户，已获授权展示。我们保留原话，不做过度的修饰。</p>
+        </div>
+      </div>
+
+      <div class="quote-grid">
+        <article class="qcard">
+          <div class="mark">“</div>
+          <p>看到修表匠那期的时候我正在地铁上，忽然想起来我爸也有那么一副放大镜。回家翻出来擦了擦，镜片上全是划痕。谢谢你们拍了这样的人。</p>
+          <div class="stars">★★★★★</div>
+          <div class="who"><span class="dot">阿</span>阿岚 · 观众 · 2026-11-21</div>
+        </article>
+        <article class="qcard">
+          <div class="mark">“</div>
+          <p>照着官网下载的采访提纲问了外婆一小时，她讲了很多从没说过的事。录音质量不好，但我觉得比什么都珍贵。希望这个专题一直做下去。</p>
+          <div class="stars">★★★★★</div>
+          <div class="who"><span class="dot">小</span>小满 · 投稿创作者 · 2026-11-16</div>
+        </article>
+        <article class="qcard">
+          <div class="mark">“</div>
+          <p>教程是真的能跟着做。图纸标了尺寸，材料清单也写清楚了在哪儿买。唯一的问题是拍摄太好看，导致我买了两倍于计划的木料。</p>
+          <div class="stars">★★★★☆</div>
+          <div class="who"><span class="dot">木</span>木工小赵 · 会员 · 2026-11-12</div>
+        </article>
+        <article class="qcard">
+          <div class="mark">“</div>
+          <p>作为同行说句实话，人本类内容最怕摆拍。你们片子里那种等待出来的沉默很难得，希望以后能多一点幕后，讲讲失败和被拒绝的部分。</p>
+          <div class="stars">★★★★★</div>
+          <div class="who"><span class="dot">纪</span>纪录片从业者老纪 · 2026-11-08</div>
+        </article>
+        <article class="qcard">
+          <div class="mark">“</div>
+          <p>画质很稳，手机上看着也不糊。就是有的片子有点长，希望能出个十分钟的版本，晚上哄完孩子只有那么点时间。</p>
+          <div class="stars">★★★☆☆</div>
+          <div class="who"><span class="dot">橙</span>橙子妈妈 · 观众 · 2026-11-03</div>
+        </article>
+        <article class="qcard">
+          <div class="mark">“</div>
+          <p>第一次投稿就被编辑认真回了信，指出了收音和字幕的两处问题，还给了修改建议。这种被当回事的感觉，比上首页还让人高兴。</p>
+          <div class="stars">★★★★★</div>
+          <div class="who"><span class="dot">林</span>林间 · 新入驻创作者 · 2026-10-29</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 timeline story + news -->
+  <section class="block" id="updates">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <span class="sec-no">06 / 品牌故事与企业动态</span>
+          <h2><span class="hl">汤芳人本艺术</span>官网的时间线</h2>
+          <p class="sec-desc">从一间十二平方米的剪辑室，到今天持续运营的人本艺术内容平台。我们把关键节点留在这里，也把最新的企业动态同步给社区。</p>
+        </div>
+      </div>
+
+      <div class="dual">
+        <div class="tl">
+          <div class="tl-item">
+            <time>2019 · 起点</time>
+            <h3>一间剪辑室与第一支短片</h3>
+            <p>汤芳用一台二手相机拍下邻居老裁缝的一天，成片 11 分钟，没有旁白。这支片子后来成为品牌的方法起点：先观察，再开机。</p>
+          </div>
+          <div class="tl-item">
+            <time>2021 · 品牌成立</time>
+            <h3>汤芳人本艺术正式注册，官网 1.0 上线</h3>
+            <p>确立原创、正版、高清三条内容底线，首批签约 9 位创作者，开始以专题方式组织内容，而非零散更新。</p>
+          </div>
+          <div class="tl-item">
+            <time>2023 · 社区化</time>
+            <h3>创作者社区开放，投稿通道启用</h3>
+            <p>上线投稿审核、作品合集与创作手册下载，当年收到来自 26 个城市的投稿，形成第一份《人本影像观察报告》。</p>
+          </div>
+          <div class="tl-item">
+            <time>2025 · 长期主义</time>
+            <h3>人本艺术年表体系建立</h3>
+            <p>同一位创作者的作品可按年份并置观看，专题企划延长至三年以上周期，内容生态开始呈现可积累的厚度。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 · 现在</time>
+            <h3>官网焕新与影像挑战赛</h3>
+            <p>官网 3.0 上线，支持合集检索与高清下载；2027 人本艺术影像挑战赛开始报名，主题为「我身边的人」。</p>
+          </div>
+        </div>
+
+        <div class="news-list">
+          <div class="news-item">
+            <time>2026-11-28</time>
+            <div>
+              <h3>官网 3.0 焕新：合集与年表检索上线</h3>
+              <p>创作者主页新增作品合集与年表视图，支持按专题、年份、地区筛选。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <time>2026-11-20</time>
+            <div>
+              <h3>《人本影像观察报告 · 冬卷》开放下载</h3>
+              <p>收录 18 位创作者的拍摄笔记与 6 个常见问题，高清 PDF 免费下载。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <time>2026-11-09</time>
+            <div>
+              <h3>2027 人本艺术影像挑战赛启动报名</h3>
+              <p>主题「我身边的人」，设短片、口述、手作三个单元，投稿截止 2027/01/20。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <time>2026-10-30</time>
+            <div>
+              <h3>与三家城市文化机构达成内容合作</h3>
+              <p>将共同开展在地影像记录计划，首站落地老城区街区档案项目。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:44px">
+        <div class="sec-head" style="margin-bottom:24px">
+          <div class="left">
+            <span class="sec-no">07 / 合作品牌</span>
+            <h2 style="font-size:clamp(22px,2.6vw,28px)">与我们一起推动人本艺术的伙伴</h2>
+          </div>
+        </div>
+        <div class="partner-grid">
+          <div class="partner"><span class="plogo" style="background:#8a6337">陶</span><span><b>陶溪影像馆</b><span>长期场地与器材支持</span></span></div>
+          <div class="partner"><span class="plogo" style="background:#4d6a4a">城</span><span><b>城市记忆档案馆</b><span>街景素材共建</span></span></div>
+          <div class="partner"><span class="plogo" style="background:#b4553f">声</span><span><b>声场录音工作室</b><span>同期声技术协作</span></span></div>
+          <div class="partner"><span class="plogo" style="background:#3f4a63">木</span><span><b>木作工坊联盟</b><span>手作专题联合出品</span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq-wrap" id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div class="left" style="max-width:700px">
+          <span class="sec-no">08 / 帮助中心</span>
+          <h2>关于<span class="hl">汤芳人本艺术</span>官网的常见问题</h2>
+          <p class="sec-desc" style="margin-left:auto;margin-right:auto">投稿、版权、下载与社区规则，都在这里。若仍未解决，可通过页面底部联系方式与我们沟通。</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="q">
+          <summary>如何向汤芳人本艺术官网投稿？</summary>
+          <div class="ans">点击导航或首屏的「我要投稿」按钮，填写作品标题、时长、拍摄地点与被拍摄者授权说明，并附上可在线预览的成片链接。官网编辑会在 5 个工作日内回复，通过后进入排期。我们优先接受有明确人物关系与真实场景的作品。</div>
+        </details>
+        <details class="q">
+          <summary>投稿作品需要满足哪些技术要求？</summary>
+          <div class="ans">建议 1080P 及以上分辨率，画幅 16:9 或 4:3 均可，音频需有同期声且尽量无明显底噪。字幕请提供可编辑的 SRT 文件。我们不要求专业设备，但对声音清晰度有基本要求，因为人本艺术的核心是人的表达。</div>
+        </details>
+        <details class="q">
+          <summary>作品版权归谁？官网如何保证正版高清？</summary>
+          <div class="ans">作品版权归创作者所有，官网获得展示与传播授权，授权范围与期限在投稿协议中明确列出。所有上线内容均经过原创核验与授权确认，标注正版高清标识。若发现侵权，可通过举报入口提交材料，我们会在 48 小时内核查处理。</div>
+        </details>
+        <details class="q">
+          <summary>官网的创作手册和报告可以下载吗？</summary>
+          <div class="ans">可以。创作手册、采访提纲、材料清单与季度《人本影像观察报告》均在对应专题页提供高清 PDF 下载，免费用于个人与非商业教学场景。商业用途请联系官网商务邮箱获取书面授权。</div>
+        </details>
+        <details class="q">
+          <summary>如何参加 2027 人本艺术影像挑战赛？</summary>
+          <div class="ans">挑战赛设有短片、口述、手作三个单元，主题为「我身边的人」。报名需在官网提交报名表并上传作品，截止时间为 2027 年 1 月 20 日。评审由品牌主理人与外部纪录片工作者共同组成，结果将在官网与企业动态中公布。</div>
+        </details>
+        <details class="q">
+          <summary>被拍摄者不愿意公开怎么办？</summary>
+          <div class="ans">我们尊重被拍摄者的最终决定权。投稿时需提供书面或录音形式的授权说明；若成片公开后被拍摄者提出撤回，官网将配合下架相关片段。这也是官网反复强调「回看」这一步的原因——作品首先属于被拍摄的人。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="bline">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#2b2318"/>
+            <circle cx="32" cy="25" r="10.5" fill="none" stroke="#e0a45c" stroke-width="2.6"/>
+            <path d="M17 53c3.4-10.4 11.4-15.4 15-15.4S43.6 42.6 47 53" fill="none" stroke="#e0a45c" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+          <strong>汤芳人本艺术</strong>
+        </div>
+        <p>汤芳人本艺术官方网站 · 专注人本艺术原创影像与内容生态建设。我们以真实的人物与生活为拍摄对象，坚持正版高清、专业制作与社区共建，为创作者与企业提供值得信赖的长期平台。</p>
+        <p style="margin-top:10px">商务合作：brand@tangfang-art.example　投稿咨询：creator@tangfang-art.example</p>
+      </div>
+      <div>
+        <h5>内容</h5>
+        <ul>
+          <li><a href="#focus">精选影像</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#scenes">艺术解析</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>社区</h5>
+        <ul>
+          <li><a href="#voices">观众口碑</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#top" data-open="submit">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>关于</h5>
+        <ul>
+          <li><a href="#updates">品牌故事</a></li>
+          <li><a href="#top">官方发布</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#top" data-open="report">举报反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="tags">
+        <span>© 2026 汤芳人本艺术 版权所有</span>
+        <span>持续运营中</span>
+        <span>备案号：京 ICP 备 2026000000 号-3</span>
+      </div>
+      <div class="tags">
+        <span>原创 · 正版 · 高清</span>
+        <span>用户至上 · 匠心制作</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* ---------- search ---------- */
+  var qInput = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var tip = document.getElementById('searchTip');
+  var suggestions = [
+    {k:'陶', t:'手上的年轮 · 陶艺人 37 天跟拍'},
+    {k:'手作', t:'我的手作台 · 旧木料做一张小凳'},
+    {k:'口述', t:'口述与家 · 家族记忆记录方法'},
+    {k:'街角', t:'回到街角 · 城市四季长镜头'},
+    {k:'光', t:'人本影像的自然光布光教程'},
+    {k:'投稿', t:'投稿入口 · 作品上传与授权说明'},
+    {k:'创作者', t:'创作者矩阵 · 汤芳、陈砚、林知夏、周木'},
+    {k:'挑战赛', t:'2027 人本艺术影像挑战赛报名'}
+  ];
+  function doSearch(){
+    var v = qInput.value.trim();
+    if(!v){ tip.textContent = '请输入作品、创作者或专题关键词，例如「手作」「口述」「街角」。'; return; }
+    var hit = suggestions.filter(function(s){ return s.t.indexOf(v) > -1 || s.k.indexOf(v) > -1; });
+    if(hit.length){
+      tip.textContent = '为你找到 ' + hit.length + ' 条相关：' + hit.map(function(h){ return h.t; }).join('；') + '。';
+      toast('已检索到相关内容，可在页面中查看');
+    } else {
+      tip.textContent = '暂未找到「' + v + '」的直接结果，可尝试「手作」「口述」「街角」等关键词，或在帮助中心获取投稿指引。';
+      toast('暂无匹配结果，试试其他关键词');
+    }
+  }
+  qBtn.addEventListener('click', doSearch);
+  qInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+  qInput.addEventListener('input', function(){ if(!qInput.value) tip.textContent = ''; });
+
+  /* ---------- likes & collect ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var c = likeBtn.querySelector('.lcount');
+      var n = parseInt(c.textContent.replace(/,/g,''), 10) || 0;
+      if(likeBtn.classList.toggle('on')){
+        n += 1; likeBtn.querySelector('.lp').textContent = '♥'; toast('已点赞，感谢支持原创');
+      } else { n -= 1; likeBtn.querySelector('.lp').textContent = '♡'; }
+      c.textContent = n.toLocaleString('en-US');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      var sp = favBtn.querySelector('span:first-child');
+      if(sp) sp.textContent = on ? '♥' : '♡';
+      toast(on ? '已加入收藏，可在个人页查看' : '已取消收藏');
+      return;
+    }
+    var openBtn = e.target.closest('[data-open]');
+    if(openBtn){
+      e.preventDefault();
+      openModal(openBtn.getAttribute('data-open'), openBtn.getAttribute('data-name') || '');
+    }
+  });
+
+  /* ---------- modal ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function closeModal(){
+    mask.classList.remove('show');
+    modalBody.innerHTML = '';
+    document.body.style.overflow = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  function openModal(kind, name){
+    var html = '';
+    if(kind === 'comment'){
+      html = '<h3 id="modalTitle">参与讨论 · 手上的年轮</h3>'
+        + '<p>说说这支片子里最打动你的一个细节。评论将展示在作品页，与更多社区成员分享。</p>'
+        + '<div class="field-row"><label for="cmtName">昵称</label><input id="cmtName" type="text" placeholder="如何称呼你"></div>'
+        + '<div class="field-row"><label for="cmtText">评论内容</label><textarea id="cmtText" rows="3" placeholder="不超过 200 字"></textarea></div>'
+        + '<button class="btn btn-primary submit" type="button" id="cmtSend">发布评论</button>';
+    } else if(kind === 'share'){
+      html = '<h3 id="modalTitle">分享这支作品</h3>'
+        + '<p>把《手上的年轮》分享给也在关注人本艺术的朋友。以下为分享方式示意。</p>'
+        + '<div class="share-row">'
+        + '<button type="button" data-share="微信">微信</button>'
+        + '<button type="button" data-share="微博">微博</button>'
+        + '<button type="button" data-share="QQ">QQ</button>'
+        + '<button type="button" id="copyLink">复制链接</button>'
+        + '</div>'
+        + '<p style="font-size:12.5px;color:#8a795f">提示：复制链接后可粘贴到任意对话中。</p>';
+    } else if(kind === 'submit'){
+      html = '<h3 id="modalTitle">投稿入口 · 汤芳人本艺术</h3>'
+        + '<p>请填写作品基本信息，官网编辑将在 5 个工作日内回复。我们优先接受有真实人物关系与清晰授权说明的作品。</p>'
+        + '<div class="field-row"><label for="subTitle">作品标题</label><input id="subTitle" type="text" placeholder="例如：我外婆的一天"></div>'
+        + '<div class="field-row"><label for="subCity">拍摄地点</label><input id="subCity" type="text" placeholder="城市 / 区域"></div>'
+        + '<div class="field-row"><label for="subDesc">作品简介</label><textarea id="subDesc" rows="3" placeholder="简单说说拍摄对象与你想记录的原因"></textarea></div>'
+        + '<button class="btn btn-primary submit" type="button" id="submitSend">提交投稿</button>';
+    } else if(kind === 'report'){
+      html = '<h3 id="modalTitle">举报与反馈</h3>'
+        + '<p>如发现侵权、违规或内容错误，请留下具体线索，我们会在 48 小时内核查。</p>'
+        + '<div class="field-row"><label for="repType">问题类型</label><input id="repType" type="text" placeholder="版权 / 内容 / 技术"></div>'
+        + '<div class="field-row"><label for="repText">详细说明</label><textarea id="repText" rows="3" placeholder="请描述具体作品与问题"></textarea></div>'
+        + '<button class="btn btn-primary submit" type="button" id="repSend">提交反馈</button>';
+    } else if(kind === 'author'){
+      var profiles = {
+        '汤芳': {f:'品牌主理人 · 导演', n:'作品 186 支，粉丝 42.6 万', d:'从业十七年，早年在纪录片剧组做场记与剪辑，2019 年创立汤芳人本艺术。主张用固定机位长时间等待，认为最好的镜头发生在准备收工之后。近年专注「人本之手」系列，长期在官网分享拍摄方法与失败经验。'},
+        '陈砚': {f:'城市影像 · 摄影指导', n:'作品 94 支，粉丝 18.3 万', d:'长期拍摄老城区与早市，在同一个机位记录四季。擅长自然光与非介入式拍摄，认为城市影像的价值在于不打扰。主持「回到街角」专题第六期，正整理十年街景素材筹备线下放映。'},
+        '林知夏': {f:'家庭记忆 · 口述记录', n:'作品 61 支，粉丝 12.9 万', d:'原中学语文老师，为记录奶奶的口述史开始学拍摄，后成为全职创作者。擅长用极简设备完成长访谈，作品里保留方言与停顿。她整理的采访提纲在官网下载量已超两万次。'},
+        '周木': {f:'手作工艺 · 教程作者', n:'作品 132 支，粉丝 24.1 万', d:'木工出身，做影像的初衷是把手艺步骤讲清楚。视频节奏很慢，每期附可下载图纸与材料清单。坚持所有教程使用可回收木料，并在作品页标注材料来源，社区口碑极高。'}
+      };
+      var p = profiles[name] || profiles['汤芳'];
+      html = '<h3 id="modalTitle">' + name + ' · 创作者档案</h3>'
+        + '<p><b>' + p.f + '</b><br>' + p.n + '</p>'
+        + '<p>' + p.d + '</p>'
+        + '<p style="font-size:12.5px;color:#8a795f">档案由创作者本人提供并经常驻编辑核实，信息以官网为准。</p>';
+    }
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+
+    var cmtSend = document.getElementById('cmtSend');
+    if(cmtSend){ cmtSend.addEventListener('click', function(){
+      var t = document.getElementById('cmtText');
+      if(!t.value.trim()){ toast('请先写下你的评论'); return; }
+      closeModal(); toast('评论已提交，审核通过后将展示');
+    }); }
+    var submitSend = document.getElementById('submitSend');
+    if(submitSend){ submitSend.addEventListener('click', function(){
+      var t = document.getElementById('subTitle');
+      if(!t.value.trim()){ toast('请填写作品标题'); return; }
+      closeModal(); toast('投稿已提交，编辑将在 5 个工作日内回复');
+    }); }
+    var repSend = document.getElementById('repSend');
+    if(repSend){ repSend.addEventListener('click', function(){
+      var t = document.getElementById('repText');
+      if(!t.value.trim()){ toast('请填写问题说明'); return; }
+      closeModal(); toast('反馈已收到，我们会在 48 小时内核查');
+    }); }
+    var copyBtn = document.getElementById('copyLink');
+    if(copyBtn){ copyBtn.addEventListener('click', function(){
+      var link = 'https://tangfang-art.example/video/hands-of-years';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动选择链接'); });
+      } else {
+        toast('当前环境不支持自动复制，请手动复制');
+      }
+    }); }
+    var shareBtns = modalBody.querySelectorAll('[data-share]');
+    for(var i=0;i<shareBtns.length;i++){
+      shareBtns[i].addEventListener('click', function(){
+        toast('已生成' + this.getAttribute('data-share') + '分享卡片（示意）');
+      });
+    }
+  }
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 620){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* ---------- count up ---------- */
+  var counters = document.querySelectorAll('[data-count]');
+  var done = false;
+  function runCount(){
+    if(done) return; done = true;
+    for(var i=0;i<counters.length;i++){
+      (function(el){
+        var target = parseInt(el.getAttribute('data-count'), 10);
+        var inner = el.querySelector('span');
+        var node = inner || el;
+        var start = null, dur = 1200;
+        function step(ts){
+          if(!start) start = ts;
+          var p = Math.min((ts - start) / dur, 1);
+          var val = Math.floor(target * (1 - Math.pow(1 - p, 3)));
+          node.textContent = val.toLocaleString('en-US');
+          if(p < 1) requestAnimationFrame(step);
+          else node.textContent = target.toLocaleString('en-US');
+        }
+        requestAnimationFrame(step);
+      })(counters[i]);
+    }
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCount(); io.disconnect(); } });
+    }, {threshold:.3});
+    io.observe(document.querySelector('.stats'));
+  } else { runCount(); }
+
+  /* ---------- smooth anchor offset fallback ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      e.preventDefault();
+      var top = target.getBoundingClientRect().top + window.scrollY - 104;
+      window.scrollTo({top: top, behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+                                                   </html>
